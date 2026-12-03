@@ -1,16 +1,21 @@
-# React + Vite
+# InteractUp — Website Reimagination (National Hackathon)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A multi-page interactive community, communication-practice, and B2B university immersion platform built to replace static, long-scroll layouts with focused, action-driven user journeys.
 
-Currently, two official plugins are available:
+## Live Links
+•⁠  ⁠*Live Website:* https://interactup.netlify.app
+•⁠  ⁠*Source Code:* https://github.com/naveenydv920-beep/Interactup-reimagination
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Key Features & Architecture
+•⁠  ⁠*True Multi-Page Navigation (8 Routes):* Dedicated views for *Home Lounge, **University Immersion, **30s Speak Booth, **Live Gallery, **Streak Arena, **Circle Matches, **Builders Launchpad, and **Core Committee*.
+•⁠  ⁠*Dynamic Persona Switcher (⁠ View as ⁠):* Instant UI & CTA adaptation for *Students, **Colleges, and **Startups*.
+•⁠  ⁠*30-Second Speak Booth:* Real-time browser speech-to-text pitch recorder with WPM fluency tracking and local session history.
+•⁠  ⁠*Streak Arena & Retention Loop:* Bronze-to-Platinum tier progression, anti-burnout Streak Pause mechanic, and 1-click LinkedIn achievement post generator.
+•⁠  ⁠*University Immersion Portal:* Landmark showcases (Delhi, Gurugram, Noida) paired with an interactive B2B cohort budget calculator.
+•⁠  ⁠*Mobile-First Navigation & Dual Theme:* Top-left Gemini-style slide drawer, Instagram-style bottom dock, and full Light/Dark mode support.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Tech Stack
+•⁠  ⁠*Frontend:* React, Vite, Tailwind CSS, Lucide Icons
+•⁠  ⁠*Browser APIs:* Web Speech API (SpeechRecognition), LocalStorage
+•⁠  ⁠*Deployment:* Netlify & GitHub
+-
